@@ -1,10 +1,11 @@
 # 《小白的股票投资启蒙课》接力记录
 
-**全课完结。** 12 个单元、66 节正文均已上线。没有下一批，无待统稿或待发布文件。
+**全课完结。** 12 个单元、66 节正文均已上线，没有下一批。
 
 - 阅读入口：[课程目录](https://socoo123.github.io/stock_web/)、[前言](https://socoo123.github.io/stock_web/preface.html)、[第一单元 01–05 课](https://socoo123.github.io/stock_web/#u01)、[第二单元 06–10 课](https://socoo123.github.io/stock_web/#u02)、[第三单元 11–16 课](https://socoo123.github.io/stock_web/#u03)、[第四单元 17–21 课](https://socoo123.github.io/stock_web/#u04)、[第五单元 22–31 课](https://socoo123.github.io/stock_web/#u05)、[第六单元 32–37 课](https://socoo123.github.io/stock_web/#u06)、[第七单元 38–43 课](https://socoo123.github.io/stock_web/#u07)、[第八单元 44–48 课](https://socoo123.github.io/stock_web/#u08)、[第九单元 49–53 课](https://socoo123.github.io/stock_web/#u09)、[第十单元 54–58 课](https://socoo123.github.io/stock_web/#u10)、[第十一单元 59–62 课](https://socoo123.github.io/stock_web/#u11)、[第十二单元 63–66 课](https://socoo123.github.io/stock_web/#u12)。
 - 已上线正文：**66 / 66**。U12 [Pages 部署成功](https://github.com/socoo123/stock_web/actions/runs/44919917798)。目录及 62–66 课均返回 HTTP 200，与核验稿逐字节一致。375px 宽逐课查看 U12 机制图、展开练习，无横向溢出。已走通 62 ↔ 63 跨单元导航，在线从目录进入毕业课、展开改价题并返回 U12。
 - 毕业核验：海天年报第 83、168–169 页的年份列、应收与应付行及调节差额已核；白宫说明的政策动词、模拟采购单和独立的持仓压力账已核。中炬年报与嘉实 ETF 披露已对照，复算毕业账：盈利门槛为每股 10.87 元，模拟持有 200 股时受损失预算约束，最高买价为 10.45 元。
+- 完结后校订（本地提交，未推送）：复核目录、前言和 66 课，修正 40 课的措辞、单位或算例说明。手机页尾导航改为逐行排列，并收紧窄屏表格列间距。上面的部署记录指校订前的完结版。
 - 写作模型：`openai-codex/gpt-6.2-astra`；思考强度：`xhigh`。通用 `task` 子 Agent 已绑定模型角色 `@chapter_worker`，直接使用绑定，不再重复传 `model`。
 - 课程范围与题目：[PLAN.md](PLAN.md)；分批写作与发布规程：[stock-next](.omp/commands/stock-next.md)。
 
